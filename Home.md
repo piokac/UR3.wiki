@@ -1,10 +1,34 @@
 Welcome to the UR3 wiki!
 
-#funkcjonalność dla UR3CPP
+# funkcjonalność dla UR3CPP
 Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku *, proszę podawać jaki moduł jej wymaga
 * pobieranie przez moduł aktualnego położenia końcówki manipulatora [kalibracja]
 
 
-#funkcjonalność dla mudułuy Kalibracji
+# funkcjonalność dla mudułu Kalibracji
 Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku *, proszę podawać jaki moduł jej wymaga
 * tutaj wymagana funkcjonalność
+
+# funkcjonalnośc dla modułu Gamepad
+* funkjconalność 1
+* funkcjonalność 2
+
+# funkcjonalnośc dla modułu Myo
+* funkjconalność 1
+* funkcjonalność 2
+
+# funkcjonalnośc dla modułu Polyline2UR
+* funkjconalność 1
+* funkcjonalność 2
+
+# funkcjonalnośc dla modułu Text2Keyboard
+* funkjconalność 1
+* funkcjonalność 2
+
+# funkcjonalnośc dla modułu ControlPanel
+* funkjconalność 1
+* funkcjonalność 2
+
+# funkcjonalnośc dla modułu Wizualizacja
+* funkjconalność 1
+* funkcjonalność 2
