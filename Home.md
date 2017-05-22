@@ -33,3 +33,7 @@ Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku 
 # funkcjonalnośc dla modułu Wizualizacja
 * funkjconalność 1
 * funkcjonalność 2
+
+# funkcjonalność modułu Ustawień
+* funkjconalność 1
+* funkcjonalność 2
