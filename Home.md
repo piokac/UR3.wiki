@@ -35,5 +35,5 @@ Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku 
 * funkcjonalność 2
 
 # funkcjonalność modułu Ustawień
-* funkjconalność 1
+* zmiana parametrów dotyczących pozostałych modułów (np. prędkość ruchu manipulatora, czułość sterowania, pozycja kamery w wizualizacji)
 * funkcjonalność 2
