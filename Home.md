@@ -20,8 +20,8 @@ Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku 
 * funkcjonalność 2
 
 # funkcjonalnośc dla modułu Polyline2UR
-* funkjconalność 1
-* funkcjonalność 2
+* aplikacja umożliwiająca rysowanie linii
+* pobieranie współrzędnych linii narysowanej w aplikacji i przedstawienie ich jako wektory
 
 # funkcjonalnośc dla modułu Text2Keyboard
 * funkjconalność 1
