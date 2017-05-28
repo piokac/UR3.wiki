@@ -36,5 +36,6 @@ Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku 
 * funkcjonalność 2
 
 # funkcjonalność modułu Ustawień
-* zmiana parametrów dotyczących pozostałych modułów (np. prędkość ruchu manipulatora, czułość sterowania, pozycja kamery w wizualizacji)
-* funkcjonalność 2
+* zapis ustawień do pliku (parametry - plik .bin, właściwości - plik .ini)
+* zmiana parametrów pozostałych modułów (modalne okno dialogowe z ustawieniami odpowiednimi dla danego modułu - wykrywanie klasy żądającej zmiany ustawień dzięki makrze Q_PROPERTY i metadanym)
+* przechowywanie ustawień (parametry - struktura, właściwości - QSettings)
