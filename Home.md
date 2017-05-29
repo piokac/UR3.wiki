@@ -4,10 +4,12 @@ Welcome to the UR3 wiki!
 Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku *, proszę podawać jaki moduł jej wymaga
 * pobieranie przez moduł aktualnego położenia końcówki manipulatora [kalibracja]
 * odczytuje dane z manipulatora [wszystkie moduły]
-* możliwość poruszania końcówką manipulatora podając wektor prędkośći [gamepad i myo]
+* możliwość poruszania końcówką manipulatora podając wektor prędkości [gamepad i myo]
+* sygnał dla zmiany parametrów [wizualizacja i ustawienia]
+* udostępnienie komend movej, movep, movel
 
 
-# funkcjonalność dla mudułu Kalibracji
+# funkcjonalność dla modułu Kalibracji
 Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku *, proszę podawać jaki moduł jej wymaga
 * tutaj wpisać wymaganą funkcjonalność
 
