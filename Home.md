@@ -34,8 +34,9 @@ Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku 
 * funkcjonalność 2
 
 # funkcjonalnośc dla modułu Wizualizacja
-* funkjconalność 1
-* funkcjonalność 2
+* Rysowanie (pobieranie danych o kątach) [wszystkie moduły]
+* Dodawanie obiektów do sceny [Polyline2UR, Text2Keyboard]
+* Rysowanie za pomocą narzędzia [Polyline2UR]
 
 # funkcjonalność modułu Ustawień
 * zapis ustawień do pliku (parametry - plik .bin, właściwości - plik .ini)
