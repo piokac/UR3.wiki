@@ -11,11 +11,11 @@ Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku 
 
 # funkcjonalność dla modułu Kalibracji
 Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku *, proszę podawać jaki moduł jej wymaga
-* możliwość skalibrowania robota poprzez podanie 3 punktów [Polyline2UR]
-* możliwość skalibrowania robota poprzez podanie 2 punktów - funkcjonalność dla kalibracji klawiatury, by użytkownik mógł podać 2 punkty, a robo sam określał odległości pomiędzy nimi - wizualizacja 2D. [Text2Keyboard]
-* możliwość skalibrowania robota poprzez podanie 1 punktu - robot będzie dzięki temu umiał określić pozycję danego punktu 1D [wszystkie moduły] 
+* możliwość skalibrowania robota poprzez podanie 3 punktów [dla Polyline2UR]
+* możliwość skalibrowania robota poprzez podanie 2 punktów - funkcjonalność dla kalibracji klawiatury, by użytkownik mógł podać 2 punkty, a robo sam określał odległości pomiędzy nimi - wizualizacja 2D. [dla Text2Keyboard]
+* możliwość skalibrowania robota poprzez podanie 1 punktu - robot będzie dzięki temu umiał określić pozycję danego punktu 1D [dla wszystkie moduły] 
 * Kalibracja każdej możliwości (3 podane wyżej) będzie zaimplementowana za pomocą 3 klas dziedziczących z jednej większej Klasy "cKalibruj"
-* klasa punkt 2D zostanie stworzona za pomocą sygnału pochodzącego od modułu wizualizacji posiadającego informacje o kontach (ma to umożliwić wpisywanie danych na klawiaturze pochylonej pod różnym kontem bez konieczności podawania 3 punktu, który określiłby kąt 90* pomiędzy płaszczyzną klawiatury) [wizualizacja]
+* klasa punkt 2D zostanie stworzona za pomocą sygnału pochodzącego od modułu wizualizacji posiadającego informacje o kontach (ma to umożliwić wpisywanie danych na klawiaturze pochylonej pod różnym kontem bez konieczności podawania 3 punktu, który określiłby kąt 90* pomiędzy płaszczyzną klawiatury) [dla wizualizacja]
 
 # funkcjonalnośc dla modułu Gamepad
 * funkjconalność 1
