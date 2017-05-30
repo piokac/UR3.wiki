@@ -18,8 +18,8 @@ Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku 
 * klasa punkt 2D zostanie stworzona za pomocą sygnału pochodzącego od modułu wizualizacji posiadającego informacje o kontach (ma to umożliwić wpisywanie danych na klawiaturze pochylonej pod różnym kontem bez konieczności podawania 3 punktu, który określiłby kąt 90* pomiędzy płaszczyzną klawiatury) [dla wizualizacja]
 
 # funkcjonalnośc dla modułu Gamepad
-* funkjconalność 1
-* funkcjonalność 2
+* możliwość poruszania odpowiednimi segmentami UR3 za pomocą "gałek" gamepada
+* możliwość przełączania się do konkretnych segmentów UR3 za pomocą przycisków gamepada
 
 # funkcjonalnośc dla modułu Myo
 * funkjconalność 1
