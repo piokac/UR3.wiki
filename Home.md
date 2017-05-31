@@ -22,8 +22,8 @@ Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku 
 * możliwość przełączania się do konkretnych segmentów UR3 za pomocą przycisków gamepada
 
 # funkcjonalnośc dla modułu Myo
-* funkjconalność 1
-* funkcjonalność 2
+* poruszanie końcówką ramienia przekazując wektory prędkości i rotację
+* zamykanie i otwieranie manipulatora (lub obsługa innej końcówki)
 
 # funkcjonalnośc dla modułu Polyline2UR
 * aplikacja umożliwiająca rysowanie linii
