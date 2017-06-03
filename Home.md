@@ -43,6 +43,7 @@ Tutaj proszę wpisywać funkcjonalność rozpoczynając każdą linię od znaku 
 * Rysowanie za pomocą narzędzia [Polyline2UR]
 
 # funkcjonalność modułu Ustawień
-* zapis ustawień do pliku (parametry - plik .bin, właściwości - plik .ini)
-* zmiana parametrów pozostałych modułów (modalne okno dialogowe z ustawieniami odpowiednimi dla danego modułu - wykrywanie klasy żądającej zmiany ustawień dzięki makrze Q_PROPERTY i metadanym)
-* przechowywanie ustawień (parametry - struktura, właściwości - QSettings)
+* odczyt domyślnych ustawień z pliku i przekazanie ich do modułów
+* zapis ustawień modułów do pliku (plik .ini)
+* zmiana parametrów modułów (modalne okno dialogowe z ustawieniami odpowiednimi dla danego modułu - wykrywanie klasy żądającej zmiany ustawień dzięki makrze Q_PROPERTY i metadanym)
+* przechowywanie informacji o kinematyce robota (notacja DH)
